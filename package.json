@@ -1,0 +1,29 @@
+{
+  "name": "yorimichi-wait",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test *.test.mjs",
+    "start:background": "node start-background.mjs",
+    "credits:build": "node scripts/build-credits.mjs",
+    "prestart": "node scripts/build-credits.mjs && node scripts/build-venue-info.mjs && node scripts/build-catalog.mjs && node scripts/build-reservations.mjs && node scripts/build-pwa.mjs",
+    "predev": "node scripts/build-credits.mjs && node scripts/build-venue-info.mjs && node scripts/build-catalog.mjs && node scripts/build-reservations.mjs && node scripts/build-pwa.mjs",
+    "prestart:background": "node scripts/build-credits.mjs && node scripts/build-venue-info.mjs && node scripts/build-catalog.mjs && node scripts/build-reservations.mjs && node scripts/build-pwa.mjs",
+    "venue-info:build": "node scripts/build-venue-info.mjs",
+    "catalog:build": "node scripts/build-catalog.mjs",
+    "pwa:build": "node scripts/build-pwa.mjs",
+    "reservations:build": "node scripts/build-reservations.mjs",
+    "icons:build": "node scripts/build-icons.mjs"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^5.0.0",
+    "prettier": "^3.6.2"
+  }
+}

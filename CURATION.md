@@ -1,0 +1,433 @@
+# 음식 분류별 유명 가게 선정 기록
+
+확인일: 2026-11-04. 순위·평점·실시간 인기 측정이 아닌 편집 목록입니다. 기존20곳을 유지하고110곳을 추가했습니다. 공식 이력·본점·대표 메뉴와 가이드의 소개 사실을 참고했습니다. 원문 리뷰와 사진을 복제하지 않았습니다. 운영시간이 충돌하거나 미확인인 경우 안내 문구를 유지합니다.
+
+## 라멘 · ラーメン (10곳)
+
+- **이치란 시부야점 (一蘭 渋谷店)**: 시부야역 근처에서 맛 집중 카운터와 천연 돈코츠 라멘을 제공하는 이치란 지점.
+  - 매장: https://ichiran.com/shop/tokyo/shibuya/
+  - 선정 근거: https://ichiran.com/shop/tokyo/shibuya/
+- **로쿠린샤 도쿄 라멘 스트리트점 (六厘舎 東京ラーメンストリート店)**: 도쿄역 공식 시설 안내가 진한 국물과 굵은 면을 결합한 쓰케멘으로 알려진 대표 매장으로 소개한다.
+  - 매장: https://shop.mtfj.co.jp/stores/61
+  - 선정 근거: https://www.tokyoeki-1bangai.co.jp/shop/detail?cd=000044
+- **후운지 신주쿠 본점 (風雲児 新宿本店)**: 2007년 신주쿠에서 창업한 쓰케멘 전문점의 본점. 제면소의 점주 인터뷰에서 창업 장소와 시기를 확인했다.
+  - 매장: https://www.fu-unji.com/
+  - 선정 근거: https://tokyo-ramen.co.jp/voice/detail_4083.html, https://www.fu-unji.com/
+- **소시 멘야 무사시 (創始 麺屋武蔵)**: 공식 사이트가 무사시 그룹의 총본점으로 명시한 신주쿠의 대표 매장.
+  - 매장: https://menya634.co.jp/storelist/shinjuku
+  - 선정 근거: https://menya634.co.jp/storelist/shinjuku
+- **소사쿠멘코보 나키류 (創作麺工房 鳴龍)**: 미쉐린 가이드가 소개하는 오쓰카 전문점. 탄탄멘과 통닭·굴 육수를 사용한 간장 라멘이 소개돼 있다.
+  - 매장: https://x.com/NAKIRYU
+  - 선정 근거: https://guide.michelin.com/gb/en/tokyo-region/tokyo/restaurant/sosakumenkobo-nakiryu
+- **긴자 하치고 (銀座 八五)**: 미쉐린 가이드에 소개된 매장. 프랑스 요리 경험을 살려 양념장 없이 완성하는 독자적인 라멘이 소개돼 있다.
+  - 매장: https://katsumoto-japan.com/ginza_hachigou.html
+  - 선정 근거: https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/chukasoba-ginza-hachigo, https://katsumoto-japan.com/ginza_hachigou.html
+- **신푸쿠사이칸 본점 (新福菜館 本店)**: 1938년 포장마차로 시작한 교토 다카바시의 라멘점. 짙은 색의 간장 국물이 특징이다.
+  - 매장: https://shinpukusaikan.net/
+  - 선정 근거: https://shinpukusaikan.net/
+- **이치란 본사 총본점 (一蘭本社総本店)**: 나카스카와바타역 근처 나카스 5초메에 있는 이치란 본사 총본점. 맛 집중 카운터에서 천연 돈코츠 라멘을 제공한다.
+  - 매장: https://ichiran.com/shop/kyushu/sohonten/
+  - 선정 근거: https://ichiran.com/shop/kyushu/sohonten/
+- **잇푸도 다이묘 본점 (一風堂 大名本店)**: 다이묘 1초메에 있는 잇푸도 본점. 하카타 돈코츠 라멘과 지점 한정 라멘을 제공한다.
+  - 매장: https://stores.ippudo.com/1001
+  - 선정 근거: https://stores.ippudo.com/1001
+- **스미레 나카노시마 본점 (すみれ 中の島本店)**: 삿포로 공식 관광 사이트가 1964년 창업한 스미레 본점으로 소개하는 삿포로 라멘 명소.
+  - 매장: http://www.sumireya.com/main/mainshop/#nakanoshima
+  - 선정 근거: https://www.sapporo.travel/gourmet/shop/shop_806/
+
+## 스키야키 · すき焼き (10곳)
+
+- **아사쿠사 이마한 고쿠사이도리 본점 (浅草今半 国際通り本店)**: 니시아사쿠사 고쿠사이도리에 있는 스키야키·샤부샤부점. 일본 각지에서 엄선한 구로게와규를 제공한다.
+  - 매장: https://www.asakusaimahan.co.jp/kokusai
+  - 선정 근거: https://www.asakusaimahan.co.jp/kokusai
+- **닌교초 이마한 닌교초 본점 (人形町今半 人形町本店)**: 1895년 창업한 규나베점 계보를 잇는 닌교초 이마한의 본점. 공식 연혁에서 아사쿠사 이마한·이마한 혼텐과 별도 회사임을 명시한다.
+  - 매장: https://restaurant.imahan.com/honten/
+  - 선정 근거: https://restaurant.imahan.com/honten/, https://imahan-tokyo.com/official/story
+- **이마한 혼텐 (今半本店)**: 창업자 아이자와 한타로에서 5대째 이어지는 스키야키점. 공식 사이트에서 아사쿠사 이마한·닌교초 이마한과 별개 회사임을 명시한다.
+  - 매장: https://imahan-honten.co.jp/
+  - 선정 근거: https://imahan-honten.co.jp/
+- **샤부샤부·스키야키 이마후쿠 (しゃぶしゃぶ・すき焼き 今福)**: 육류에 정통한 장인의 구로게와규 선별과 일본요리 기법을 결합하는 전문점으로 공식 소개된다.
+  - 매장: https://valuet.co.jp/brands/imafuku
+  - 선정 근거: https://valuet.co.jp/brands/imafuku
+- **와규 스키야키 이세주 (和牛すき焼き 伊勢重)**: 1869년 창업. 손으로 썬 와규·와리시타·숯불을 지켜 온 스키야키 전문점이라는 연혁이 공식 소개되어 있다.
+  - 매장: https://www.iseju.com/
+  - 선정 근거: https://www.iseju.com/
+- **친야 아사쿠사 본점 (ちんや 浅草本店)**: 1880년 창업해 1903년 스키야키 전문점으로 전환했다. 2021년 일시 휴업 후 2022년 3월 18일 새 주소에서 재개한 연혁을 공식이 기록한다.
+  - 매장: https://chinya.co.jp/location
+  - 선정 근거: https://chinya.co.jp/story, https://chinya.co.jp/location
+- **하리주 도톤보리 본점 일본요리 (はり重 道頓堀本店 日本料理)**: 1919년 창업한 구로게와규 전문점의 도톤보리 본점. 공식은 일본요리·그릴·카레를 별도 부문으로 안내한다.
+  - 매장: https://www.harijyu.co.jp/shop-info/2173
+  - 선정 근거: https://www.harijyu.co.jp/, https://www.harijyu.co.jp/shop-info/2173
+- **스키야키 기타무라 (すき焼き 北むら)**: 1881년 창업 이후 신사이바시의 같은 자리에서 영업해 온 스키야키 전문점이라는 공식 설명이 있다. 오사카 공식 관광정보에서도 노포로 소개된다.
+  - 매장: http://shimizu.or.jp/kitamura/home.html
+  - 선정 근거: http://shimizu.or.jp/kitamura/home.html, https://osaka-info.jp/en/spot/kitamura/
+- **미시마테이 본점 (三嶋亭 本店)**: 데라마치 산조의 교마치야 건물에 있는 미시마테이 본점. 구로게와규 스키야키와 샤부샤부, 오일야키를 제공한다.
+  - 매장: https://www.mishima-tei.co.jp/shop/honten.html
+  - 선정 근거: https://www.mishima-tei.co.jp/shop/honten.html
+- **모리타야 기야마치점 본관 (モリタ屋 木屋町店 本館)**: 돌길 골목 안 가모가와변의 요정형 매장. 교토시 공식 관광 Navi에서도 교토산 소고기·구로게와규와 여름 강변 마루를 소개한다.
+  - 매장: https://moritaya-kyoto.co.jp/restaurant/kiyamachi
+  - 선정 근거: https://moritaya-kyoto.co.jp/restaurant/kiyamachi, https://ja.kyoto.travel/tourism/single01.php?category_id=4&tourism_id=3002
+
+## 오코노미야키 · お好み焼き (10곳)
+
+- **치보 도톤보리 빌딩점 (千房 道頓堀ビル店)**: 오사카 도톤보리의 치보 도톤보리 빌딩 1~6층에 있는 오코노미야키 체인 치보의 지점.
+  - 매장: https://shop.chibo.com/detail/28
+  - 선정 근거: https://shop.chibo.com/detail/28
+- **미즈노 (美津の)**: 공식 사이트가 도톤보리에서 70년 이상 이어온 역사와 미즈노야키·야마이모야키를 소개한다.
+  - 매장: https://www.mizuno-osaka.com/sp/shopinfo.html
+  - 선정 근거: https://www.mizuno-osaka.com/
+- **아지노야 본점 (味乃家 本店)**: 1965년 창업한 난바의 노포이며 공식에서 본점으로 명시한다.
+  - 매장: https://ajinoya-okonomiyaki.com/top/company/main-shop/
+  - 선정 근거: https://ajinoya-okonomiyaki.com/top/company/main-shop/
+- **키지 본점(신우메다 쇼쿠도가이) (きじ 本店（新梅田食道街）)**: 쇼쿠도가이 공식이 3대째 이어지는 인기점과 모던야키를 소개하며 여행 가이드가 스카이빌딩점과 본점을 구별한다.
+  - 매장: https://shinume.com/shop/%E3%81%8D%E3%81%98
+  - 선정 근거: https://shinume.com/shop/%E3%81%8D%E3%81%98, https://insideosaka.com/kiji
+- **후쿠타로 본점 (福太郎 本店)**: 공식이 본점과 자체 간장 소스 네기야키를 소개하고 2023년 전국 편의점 감수 상품 출시도 기록한다.
+  - 매장: https://2951.jp/
+  - 선정 근거: https://2951.jp/
+- **오코노미야키 유카리 소네자키 본점 (お好み焼 ゆかり 曾根崎本店)**: 공식이 소네자키 본점으로 명시하는 대표 매장으로 독자 배합 가루·소스와 요도란 달걀 사용을 소개한다.
+  - 매장: https://www.yukarichan.co.jp/shop/honten.html
+  - 선정 근거: https://www.yukarichan.co.jp/shop/honten.html, https://www.yukarichan.co.jp/
+- **오사카 보테주 본점 (大阪ぼてぢゅう 本店)**: 공식에 1953년 창업을 기록한 오사카 보테주 본점으로 두툼한 오코노미야키 전통을 소개한다.
+  - 매장: https://osaka-botejyu.com/shop/
+  - 선정 근거: https://osaka-botejyu.com/, https://osaka-botejyu.com/shop/
+- **밋짱 소혼텐 핫초보리 본점 (みっちゃん総本店 八丁堀本店)**: 공식에서 핫초보리 본점으로 명시하며 바쁜 날에는 본점만 800장을 굽는다고 소개하는 대표점.
+  - 매장: https://www.okonomi.co.jp/hatchobori.html
+  - 선정 근거: https://www.okonomi.co.jp/hatchobori.html
+- **레이짱(히로시마역 ekie) (麗ちゃん（広島駅ekie）)**: 공식이 50년 이상 된 노포로 소개하며 2018년 ekie 이전과 생오징어·생새우 스페셜을 안내한다.
+  - 매장: https://www.o-reichan.jp/shop.htm
+  - 선정 근거: https://www.o-reichan.jp/index.htm, https://www.o-reichan.jp/shop.htm
+- **오코노미야키 나가타야 (お好み焼 長田屋)**: 공식이 면을 푸는 수프까지 공들인 전문점으로 소개하며 해외 관광객의 재방문도 기록한다.
+  - 매장: http://nagataya-okonomi.com/access.html
+  - 선정 근거: http://nagataya-okonomi.com/shop.html
+
+## 덮밥 · 丼もの (10곳)
+
+- **니혼바시 가이센동 쓰지한 니혼바시 본점 (日本橋海鮮丼 つじ半 日本橋本店)**: 공식 니혼바시 본점. 쓰지타와 가네코한노스케 창업자가 함께 시작한 해산물덮밥 전문점이다. 텐동이 아닌 해산물덮밥으로 분류했다.
+  - 매장: https://www.tsujihan-jp.com/blank
+  - 선정 근거: https://www.tsujihan-jp.com/blank, https://www.tsujihan-jp.com/
+- **다마히데 닌교초 (玉ひで)**: 공식 첫 페이지가 1760년 창업과 오야코동을 명시하고 오야코동 탄생 이야기를 안내하는 역사 깊은 닭요리 전문점.
+  - 매장: http://www.tamahide.co.jp/goannai.html
+  - 선정 근거: http://www.tamahide.co.jp/index.html
+- **도리토 분텐 (鳥藤分店)**: 쓰키지 장외시장 공식 안내가 1906년 창업한 닭고기 전문점의 직영 식당으로 소개한다. 도리주·야키토리동 등 닭고기 덮밥을 제공하는 전문 식당이다.
+  - 매장: http://toritoh.com/
+  - 선정 근거: https://www.tsukiji.or.jp/shoplist/cat-d/cat-14/009/
+- **기쓰네야 쓰키지 (きつねや 築地)**: 쓰키지 장외시장 공식 안내가 할아버지 때부터 이어진 곱창 조림과 이를 밥에 올린 대표 곱창덮밥을 소개한다.
+  - 매장: null
+  - 선정 근거: https://www.tsukiji.or.jp/shoplist/cat-d/cat-14/046/
+- **오바나 미나미센주 (尾花 南千住)**: 노포 음식점 전문 가이드가 1868년 창업과 메이지 말기 미나미센주 이전을 기록한다. 역사·주소·요리 종류만 사용하고 평가·감상은 수록하지 않았다.
+  - 매장: null
+  - 선정 근거: http://shinise.tv/obana-minamisenju
+- **5대 노다이와 아자부 이쿠라 본점 (五代目 野田岩 麻布飯倉本店)**: 미쉐린 가이드 편집 소개가 에도막부 시대부터의 역사와 5대 가네모토 가네지로의 찌기·굽기 기술을 설명한다. 평점·별은 전재하지 않았다.
+  - 매장: http://www.nodaiwa.co.jp/omise.html
+  - 선정 근거: https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/nodaiwa-azabu-Iikura-honten-1194124
+- **요시노야 오사카 교바시점 (吉野家 大阪京橋店)**: 히가시노다마치에 있는 규동 체인 요시노야의 오사카 교바시점. 포장 서비스를 제공한다.
+  - 매장: https://stores.yoshinoya.com/yoshinoya/spot/detail?code=ysn_042332
+  - 선정 근거: https://stores.yoshinoya.com/yoshinoya/spot/detail?code=ysn_042332
+- **하카타 명물 요시즈카 우나기야 (博多名代 吉塚うなぎ屋)**: 나카스 2초메에서 1873년 창업한 장어 전문점. 독자적인 굽기 기법인 고나시로 완성한 장어구이와 장어덮밥·우나주를 제공한다.
+  - 매장: https://yoshizukaunagi.com/access/
+  - 선정 근거: https://yoshizukaunagi.com/access/
+- **아쓰타 호라이켄 본점(진야) (あつた蓬莱軒 本店（陣屋）)**: 공식 사이트가 1873년 창업 역사와 본점을 소개하고 히쓰마부시를 등록상표·대표 음식으로 설명한다. 진구점·마쓰자카야점이 아닌 본점 진야를 등록했다.
+  - 매장: https://www.houraiken.com/access.html
+  - 선정 근거: https://www.houraiken.com/, https://www.houraiken.com/honten/index.html
+- **히쓰마부시 나고야 빈초 라시크점 (ひつまぶし名古屋 備長 ラシック店)**: 지정한 사카에 지역의 공식 명칭인 라시크점을 채택했다. 브랜드 공식은 찌지 않고 굽는 나고야식 지야키와 다마리간장·미림을 특징으로 설명한다.
+  - 매장: https://hitsumabushi.co.jp/store_details/Lachic
+  - 선정 근거: https://hitsumabushi.co.jp/store_details/Lachic, https://hitsumabushi.co.jp/
+
+## 스시 · 寿司 (10곳)
+
+- **스시잔마이 본점 (すしざんまい 本店)**: 쓰키지 장외시장에 있는 스시잔마이 1호점.
+  - 매장: https://www.kiyomura.co.jp/store/detail/1
+  - 선정 근거: https://www.kiyomura.co.jp/store/detail/1
+- **긴자 큐베이 긴자 본점 (銀座久兵衛 銀座本店)**: 긴자 공식 가이드가 소개하는 스시 전문점의 긴자 본점. 공식 지점 안내에서 로산진 미니 갤러리와 스시 가이세키를 확인했다.
+  - 매장: https://www.kyubey.jp/shoplist/ginza
+  - 선정 근거: https://www.kyubey.jp/shoplist/ginza, https://www.ginza.jp/shop/890
+- **스시다이 도요스시장 (寿司大 豊洲市場)**: 시설 확인을 거친 여행 가이드가 도요스시장의 스시 전문점과 대표 메뉴 오마카세 세트를 소개한다. 시장 음식점조합 연혁에서 2018년 쓰키지 이전을 확인했다.
+  - 매장: http://toyosu.tsukijigourmet.or.jp/shop/6-sushidai/index.html
+  - 선정 근거: https://www.gltjp.com/ja/directory/item/17059/, http://toyosu.tsukijigourmet.or.jp/shop/6-sushidai/index.html
+- **다이와스시 도요스시장 (大和寿司 豊洲市場)**: 도쿄의 식품 정보 사이트 TOKYO GROWN이 쓰키지 시절부터 알려진 도요스 스시점으로 소개한다. 스시다이와 다른 5구역 매장이다.
+  - 매장: http://toyosu.tsukijigourmet.or.jp/shop/5-daiwazushi/index.html
+  - 선정 근거: https://tokyogrown.jp/node/753961
+- **우메가오카 스시노 미도리 총본점 (梅丘寿司の美登利 総本店)**: 공식 사이트가 미도리의 출발점으로 소개하는 총본점. 한정 메뉴가 있는 창업지 대표 매장을 선정했다.
+  - 매장: https://www.sushinomidori.co.jp/shops/honkan/
+  - 선정 근거: https://www.sushinomidori.co.jp/shops/honkan/
+- **긴자 스시코 본점 (銀座寿司幸本店)**: 공식 사이트가 1885년 창업, 4대 주인 스기야마 마모루, 스시·와인 조합을 명시하는 긴자 본점이다.
+  - 매장: https://ginza-sushikou-honten.com/ja
+  - 선정 근거: https://ginza-sushikou-honten.com/ja
+- **스시노 무사시 산조 본점 (寿しのむさし 三条本店)**: 1977년 창업한 회전초밥점의 본점. 가와라마치 산조 북쪽에서 장인이 생선을 손질하고 초밥을 만든다.
+  - 매장: https://sushinomusashi.com/shop
+  - 선정 근거: https://sushinomusashi.com/shop
+- **이즈우 본점 (いづう 本店)**: 공식 사이트가 1781년 창업과 대표 고등어 스시를 설명한다. 교토 화류가와 함께해 온 역사를 가진 전문점 본점이다.
+  - 매장: https://www.izuu.jp/
+  - 선정 근거: https://www.izuu.jp/
+- **회전초밥 네무로 하나마루 JR타워 스텔라플레이스점 (回転寿司 根室花まる JRタワーステラプレイス店)**: DiGJAPAN!이 이 지점의 네무로·오타루 해산물을 소개한다. 정확한 주소와 영업시간은 공식 지점 페이지로 별도 확인했다.
+  - 매장: https://www.sushi-hanamaru.com/store/details/s03.html
+  - 선정 근거: https://www.sushi-hanamaru.com/store/details/s03.html, https://digjapan.travel/en/spot/id=6754
+- **회전초밥 토리톤 도요히라점 (回転寿し トリトン 豊平店)**: 삿포로 공식 관광 가이드가 도요히라점을 주소와 함께 소개한다. 홋카이도산 가리비 등 지역 식재료를 다루는 브랜드의 실제 가이드 등재 지점이다.
+  - 매장: http://toriton-kita1.jp/shop/toyohira
+  - 선정 근거: http://toriton-kita1.jp/shop/toyohira, https://www.sapporo.travel/gourmet/shop/%E5%9B%9E%E8%BB%A2%E5%AF%BF%E3%81%97-%E3%83%88%E3%83%AA%E3%83%88%E3%83%B3
+
+## 야키니쿠 · 焼肉 (10곳)
+
+- **조조엔 롯폰기 본점 (叙々苑 六本木本店)**: 공식이 조조엔 발상지라고 명시한 대표 본점을 선정했으며 임의의 체인 지점이 아니다.
+  - 매장: https://www.jojoen.co.jp/shop/jojoen/roppongi
+  - 선정 근거: https://www.jojoen.co.jp/shop/jojoen/roppongi
+- **야키니쿠 우시고로 긴자점 (焼肉うしごろ 銀座店)**: A5등급 일본산 구로게와규를 사용하는 전문 브랜드의 긴자점. 운영사는 2014년 개점·2021년 리뉴얼을 기록한다.
+  - 매장: https://ushigoro.com/shop/ginza
+  - 선정 근거: https://sangue.co.jp/en/brand/ushigoro, https://ushigoro.com/shop/ginza
+- **요로니쿠 미나미아오야마 본점 (よろにく 南青山本店)**: 매장 공식 사이트에서 미나미아오야마 본점으로 안내한다. 이큐의 매장 소개에서도 고기로 감싼 한입 밥과 트러플 요리를 특징으로 소개한다.
+  - 매장: https://a388101.gorp.jp/
+  - 선정 근거: https://a388101.gorp.jp/, https://restaurant.ikyu.com/119198
+- **야키니쿠 점보 하나레 (焼肉ジャンボ はなれ)**: 매장 공식 소개에서 A5 구로게와규를 육질에 맞게 손질하고 날마다 달라지는 희소 부위를 제공하는 전문점으로 설명한다.
+  - 매장: https://yakiniku-jambo.com/hanare.html
+  - 선정 근거: https://yakiniku-jambo.com/hanare.html, https://yakinikujambo-hanare.gorp.jp/
+- **스타미나엔 (スタミナ苑)**: 공식 연혁에 1968년 시카하마에서 창업해 같은 자리·건물에서 영업해 왔다고 기록한 야키니쿠 노포.
+  - 매장: https://sutaminaen.com/
+  - 선정 근거: https://sutaminaen.com/history
+- **스미비 야키니쿠 나카하라 (炭火焼肉 なかはら)**: 공식 영문 메뉴가 자르는 각도·두께에 따른 식감 차이를 중시하는 손질 기법을 설명한다. 코스 전문 숯불 야키니쿠점으로 선정했다.
+  - 매장: https://sumibiyakinikunakahara.com/sp/info.html
+  - 선정 근거: https://sumibiyakinikunakahara.com/sp/en/menu.html, https://sumibiyakinikunakahara.com/sp/info.html
+- **야키니쿠 호르몬 소라 쓰루하시 본점 (焼肉ホルモン 空 鶴橋本店)**: 공식이 쓰루하시 본점으로 명시하는 호르몬 구이 전문점. 인접한 지점·신관·텐트관과 주소를 구분해 등록한다.
+  - 매장: https://www.yakinikusora.jp/accece.html
+  - 선정 근거: https://www.yakinikusora.jp/accece.html, https://www.yakinikusora.jp/
+- **마쓰사카규 야키니쿠 M 호젠지요코초점 (松阪牛焼肉 M 法善寺横丁店)**: 마쓰사카규 전문 브랜드의 호젠지요코초 돌길에 면한 매장. 공식이 마쓰사카규 코스와 위치를 지점별로 안내한다.
+  - 매장: https://matsusaka-projects.com/shop/houzenji
+  - 선정 근거: https://matsusaka-projects.com/shop/houzenji
+- **만료 미나미모리마치점 (万両 南森町店)**: 공식이 히우치 부위로 만든 환상의 갈비를 간판 메뉴로 소개한다. 한 마리 구매 방식의 희소 부위와 시치린 숯불구이가 특징이다.
+  - 매장: https://yakiniku-manryo.orwst.com/minamimorimachi/ja
+  - 선정 근거: https://yakiniku-manryo.orwst.com/minamimorimachi/ja
+- **교노 야키니쿠도코로 히로 센본산조 본점 (京の焼肉処 弘 千本三条本店)**: 공식이 1997년 개점한 야키니쿠 히로의 첫 번째 매장으로 명시한다. 교토 정육점이 운영하는 브랜드의 대표 본점이다.
+  - 매장: https://yakiniku-hiro.com/shop/honten.php
+  - 선정 근거: https://yakiniku-hiro.com/shop/honten.php
+
+## 우동 · うどん (10곳)
+
+- **타니야 본점 (谷や 本店)**: 2026년 공식 브랜드 사이트가 닌교초 본점으로 명시하며 2016–2019년판 빕 구르망 등재 이력을 안내한다.
+  - 매장: https://udontaniya.wixsite.com/website
+  - 선정 근거: https://udontaniya.com/
+- **우동 신 (うどん 慎)**: 공식은 매 그릇 갓 만드는 방식을 설명하며 매장 감수 GOOD LUCK TRIP 기사가 2011년 개업한 인기 전문점으로 소개한다.
+  - 매장: https://udonshin.com/
+  - 선정 근거: https://udonshin.com/, https://www.gltjp.com/ja/directory/item/14443
+- **도톤보리 이마이 본점 (道頓堀 今井 本店)**: 도톤보리에 있는 이마이 본점으로 전통 육수를 사용한 우동과 계절 요리를 제공한다.
+  - 매장: https://www.d-imai.com/shops/honten/
+  - 선정 근거: https://www.d-imai.com/shops/honten/
+- **쓰루톤탄 소에몬초점 (つるとんたん 宗右衛門町店)**: 공식이 1989년 개업을 기록하며 소에몬초 상점가 공식에서 쓰루톤탄 본점으로 소개한다.
+  - 매장: https://www.tsurutontan.co.jp/shop/soemoncho
+  - 선정 근거: https://www.tsurutontan.co.jp/shop/soemoncho, https://soemon-cho.com/shop/%E3%81%A4%E3%82%8B%E3%81%A8%E3%82%93%E3%81%9F%E3%82%93%E3%80%80%E5%AE%97%E5%8F%B3%E8%A1%9B%E9%96%80%E7%94%BA%E5%BA%97/
+- **가마아게 마키노우동 가후리 본점 (釜揚げ 牧のうどん 加布里本店)**: 이토시마시 관광협회가 이토시마에서 시작한 인기 우동점의 뿌리로 소개하는 가후리 본점.
+  - 매장: https://www.makinoudon.jp/cont6/main.html
+  - 선정 근거: https://kanko-itoshima.jp/spot/makinoudon
+- **야마모토야 혼텐 오몬 본점 (山本屋本店 大門本店)**: 야마모토야 혼텐 공식 매장 목록이 명확히 본점으로 지정하는 오몬점.
+  - 매장: https://yamamotoyahonten.co.jp/shop
+  - 선정 근거: https://yamamotoyahonten.co.jp/shop
+- **우동 혼진 야마다야 사누키 본점 (うどん本陣 山田家 讃岐本店)**: 공식이 약 800평 부지와 등록유형문화재 저택을 갖춘 사누키 본점으로 소개한다.
+  - 매장: https://yamada-ya.com/honten.html
+  - 선정 근거: https://yamada-ya.com/honten.html
+- **야마고에 우동 (山越うどん)**: 공식이 80년 이상 제면 역사와 단골이 달걀을 가져오며 탄생한 가마타마를 소개한다. 현 관광협회도 대표 제면소형 매장으로 등재.
+  - 매장: https://yamagoeudon.com/基本情報・営業時間
+  - 선정 근거: https://yamagoeudon.com/, https://www.my-kagawa.jp/udon/540
+- **가마아게 우동 나가타 인 가노카 (釜あげうどん 長田in香の香)**: 공식이 가마아게 우동의 단일 매장임을 밝히며 계열점·해외점·면 도매가 없다고 명시한다.
+  - 매장: https://www.kanoka.jp/html/page6.html
+  - 선정 근거: https://kanoka.jp/
+- **데우치 주단 우동 바카이치다이 (手打十段 うどんバカ一代)**: 공식이 2004년 4월 12일 창업과 가마버터 인기 1위를 기록하며 가가와현 관광협회도 원조 가마버터 우동을 소개한다.
+  - 매장: http://www.udonbakaichidai.co.jp/company.html
+  - 선정 근거: http://www.udonbakaichidai.co.jp/company.html, https://www.my-kagawa.jp/udon/570
+
+## 소바 · そば (10곳)
+
+- **간다 야부소바 (かんだやぶそば)**: 간다아와지초에서 세이로 소바를 제공하는 간다 야부소바.
+  - 매장: https://www.yabusoba.net/shop
+  - 선정 근거: https://www.yabusoba.net/shop
+- **간다 마쓰야 본점 (神田まつや 本店)**: 1884년 창업. 지요다구 공식 관광 안내가 간다의 대표 노포이자 도쿄도 선정 역사적 건조물에 있는 매장으로 소개한다.
+  - 매장: http://www.kanda-matsuya.jp/index-01.htm
+  - 선정 근거: https://visit-chiyoda.tokyo/app/spot/detail/359
+- **소혼케 사라시나 호리이 아자부주반 본점 (総本家更科堀井 麻布十番本店)**: 1789년 창업한 사라시나의 계보를 잇는다. 노포 취재에서 현재 아자부주반 본점은 1984년 다시 출발한 매장으로 설명한다.
+  - 매장: https://www.sarashina-horii.com/azabu
+  - 선정 근거: https://agatajapan.com/shinise/sohonke-sarashina-horii
+- **아즈마바시 야부소바 (吾妻橋やぶそば)**: 간다 야부소바에서 17년 수련한 점주가 1984년 개점. 쇼가쿠칸 잡지 사라이가 야부 전통을 잇는 전문점으로 취재했다.
+  - 매장: https://azumabashi-yabusoba.jp/info/
+  - 선정 근거: https://serai.jp/gourmet/1268550
+- **혼무라안 오기쿠보 본점 (本むら庵 荻窪本店)**: 1924년 창업한 오기쿠보 본점. 스기나미 지역사 취재가 100년 역사와 맷돌 제분·수타 소바로의 전환을 소개한다.
+  - 매장: https://honmura-an.co.jp/access
+  - 선정 근거: https://www.suginamigaku.org/2025/01/i-honmuraan.html, https://honmura-an.co.jp/access
+- **무로마치 스나바 니혼바시 본점 (室町砂場 日本橋本店)**: 1869년 창업. 공식 사이트가 덴자루·덴모리의 발상지로 설명하는 무로마치 스나바의 니혼바시 본점.
+  - 매장: https://www.muromachi-sunaba.co.jp/nihonbashi/
+  - 선정 근거: https://www.muromachi-sunaba.co.jp/
+- **우에노 야부소바 총본점 (上野藪そば 総本店)**: 1892년 전신인 야부야스로 현재 자리에서 창업. 공식 연혁이 4대·130여 년의 계승을 설명한다.
+  - 매장: https://www.uenoyabusobasouhonten.com/
+  - 선정 근거: https://www.uenoyabusobasouhonten.com/%E6%B2%BF%E9%9D%A9
+- **총본가 니신소바 마쓰바 본점 (総本家にしんそば 松葉 本店)**: 기온시조역 6번 출구 근처, 미나미자 옆에 있는 니신소바 전문점 마쓰바의 본점.
+  - 매장: https://www.sobamatsuba.co.jp/access
+  - 선정 근거: https://www.sobamatsuba.co.jp/access
+- **미소카안 가와미치야 (晦庵 河道屋)**: 교토부 관광연맹이 약 300년 역사의 소바점으로 소개. 공식 이전 공지에서 2025년 10월 19일 재개점과 새 주소를 확인했다.
+  - 매장: http://www.kawamichiya.co.jp/misokaan
+  - 선정 근거: https://www.kyoto-kankou.or.jp/info_search/1087, http://www.kawamichiya.co.jp/misokaan
+- **소바도코로 우즈라야 (蕎麦処 うずら家)**: 도가쿠시 관광협회와 나가노시 공식 관광 안내가 소개하는 주샤 지역 전문점. 현지 메밀을 한겨울에 제분·보관하고 전통 수작업으로 만든다.
+  - 매장: https://uzuraya.nagano.jp/
+  - 선정 근거: https://togakushi-21.jp/spot/316, https://www.nagano-cvb.or.jp/modules/sightseeing/page/196
+
+## 돈카츠 · とんかつ (10곳)
+
+- **야바톤 도쿄 긴자점 (矢場とん 東京銀座店)**: 긴자 2초메에서 나고야 명물 미소카츠를 제공하는 야바톤 지점.
+  - 매장: https://www.yabaton.com/stores/tokyo-ginza
+  - 선정 근거: https://www.yabaton.com/stores/tokyo-ginza
+- **돈카츠 마이센 아오야마 본점 (とんかつ まい泉 青山本店)**: 전국에 매장을 둔 마이센이 공식적으로 안내하는 아오야마 본점이다.
+  - 매장: https://mai-sen.com/shop/shop-9960/
+  - 선정 근거: https://mai-sen.com/shop/shop-9960/
+- **돈카츠 돈키 메구로 본점 (とんかつ とんき 目黒本店)**: 매장 사이트가 1939년 창업으로 안내하는 메구로의 노포 본점. 지역 상점가도 오래된 전문점으로 소개한다.
+  - 매장: https://tonkatsutonki-megurohonten.com/ja
+  - 선정 근거: https://tonkatsutonki-megurohonten.com/ja, https://gonnosuke.com/?p=261
+- **긴자 바이린 본점 (銀座梅林 本店)**: 1927년 긴자 최초의 돈카츠 전문점으로 문을 연 노포. 공식 창업 이력과 긴자 공식 가이드 소개를 참고해 선정했습니다.
+  - 매장: https://ginzabairin.jp/
+  - 선정 근거: https://ginzabairin.jp/, https://www.ginza.jp/ja/shop/897
+- **돈카츠 나리쿠라 (とんかつ成蔵)**: 공식 소개에서 미타니 나리쿠라의 온도 조절과 흰 튀김옷을 특징으로 내세우는 전문점. 이전 주소는 공식과 예약 창구가 일치한다.
+  - 매장: https://tonkatsu-narikura.com/
+  - 선정 근거: https://tonkatsu-narikura.com/, https://omakase.in/en/r/qw473765.18
+- **돈카츠 히나타 (とんかつ ひなた)**: 미쉐린 가이드가 브랜드 돼지의 여러 부위를 즐길 수 있는 전문점으로 소개한다.
+  - 매장: https://www.facebook.com/tonkatsuhinata
+  - 선정 근거: https://guide.michelin.com/jp/ja/tokyo-region/tokyo/restaurant/tonkatsu-hinata, https://tabelog.com/tokyo/A1305/A130503/13204289
+- **돈카츠 니시아자부 부타구미 (とんかつ 西麻布 豚組)**: 요리 전문지 요리왕국이 브랜드 돼지고기를 탐구하는 니시아자부 전문점으로 특집 소개했다.
+  - 매장: http://www.butagumi.com/nishiazabu/about.php
+  - 선정 근거: https://cuisine-kingdom.com/butagumi
+- **간다 폰치켄 (神田ポンチ軒)**: 공식 사이트가 2015–2024년 미쉐린 빕 구르망 연속 선정 이력을 밝히는 전문점.
+  - 매장: https://www.ponchiken.jp/
+  - 선정 근거: https://www.ponchiken.jp/
+- **가쓰키치 스이도바시점 (かつ吉 水道橋店)**: 연혁에 1962년 11월 스이도바시점 개점이 기록된 노포. 공식 소개는 문인들이 찾았던 역사도 설명한다.
+  - 매장: https://katsukichi.owst.jp/
+  - 선정 근거: https://www.bodaijyu.co.jp/ja/company/history, https://katsukichi.owst.jp/gallery
+- **돈카츠 가쓰쿠라 산조 본점 (名代とんかつ かつくら 三条本店)**: 공식 사이트가 교토에서 탄생한 가쓰쿠라의 본점으로 명시한 대표 매장.
+  - 매장: https://www.katsukura.jp/shops/sanjo
+  - 선정 근거: https://www.katsukura.jp/shops/sanjo
+
+## 정식 · 定食 (10곳)
+
+- **요시카미 아사쿠사점 (ヨシカミ 浅草店)**: 공식 연혁이 1951년 창업을 기록하며 아사쿠사 상점연합회도 인기 양식점으로 소개한다.
+  - 매장: https://www.yoshikami.co.jp/info01.html
+  - 선정 근거: https://www.yoshikami.co.jp/info01.html, https://asakusa-shoren.jp/stores/609
+- **다이메이켄 니혼바시 (たいめいけん 日本橋)**: 1931년 창업 양식점. 공식 연혁은 2021년 4월 29일 니혼바시무로마치 1-8-6에서의 재개점을 기록한다.
+  - 매장: https://www.taimeiken.co.jp/
+  - 선정 근거: https://www.taimeiken.co.jp/, https://taimeiken.co.jp/profile/index.html
+- **신주쿠 아카시아 본점 (新宿アカシア 本店)**: 공식 사이트가 1963년부터 이어온 양배추롤 스튜의 발상 본점으로 소개한다.
+  - 매장: https://www.restaurant-acacia.com/アカシアshinjuku-honten/
+  - 선정 근거: https://www.restaurant-acacia.com/アカシアshinjuku-honten/
+- **오토야 이케부쿠로 동쪽 출구점 (大戸屋ごはん処 池袋東口店)**: 공식 연혁이 1958년 창업한 오토야 식당을 현재의 이케부쿠로 동쪽 출구점으로 명시하는 창업 연고 매장이다.
+  - 매장: https://store.ootoya.com/detail/27186/
+  - 선정 근거: https://www.ootoya.jp/corporate/history.html
+- **에비스 도나베밥 나카요시 본점 (恵比寿 土鍋炊ごはん なかよし 本店)**: 운영사 2019년 발표가 에비스에서 창업 36년 된 본점으로 기록하며 현재 공식 목록도 본점으로 소개한다.
+  - 매장: https://www.shikinodaidokoro.co.jp/ebisu-nakayoshi-honten
+  - 선정 근거: https://www.dreamnews.jp/press/0000197001
+- **히시다야 (菱田屋)**: 지역 상점회 공식 페이지가 창업 100년 이상이며 매체 취재가 잦은 정식 명점으로 소개한다.
+  - 매장: https://www.instagram.com/hishidaya/
+  - 선정 근거: https://komabatodaimae.com/hishidaya, https://tabelog.com/tokyo/A1318/A131801/13010480
+- **그릴 론 한큐 산반가이점 (グリルロン 阪急三番街店)**: 공식 소개에서 약 반세기 영업하며 TV·잡지에 자주 소개되는 양식점으로 설명하는 대표 매장.
+  - 매장: https://www.ron-corp.com/grillron
+  - 선정 근거: https://www.ron-corp.com/grillron, https://www.h-sanbangai.com/en/shop/detail/183
+- **그릴 고다카라 (グリル小宝)**: 후진가호가 1961년 창업하고 3대에 걸친 단골이 있는 양식점으로 소개했다.
+  - 매장: http://grillkodakara.com/grillkodakara/Home.html
+  - 선정 근거: https://www.fujingaho.jp/gourmet/a77560/gurirukodakara/
+- **규카츠 교토 가쓰규 폰토초 본점 (牛カツ京都勝牛 先斗町本店)**: 공식 사이트가 본점으로 안내하며 운영사 감수 여행 가이드도 2014년 창업 브랜드의 대표 매장으로 소개한다.
+  - 매장: https://gyukatsu-kyotokatsugyu.com/store/pontochohonten
+  - 선정 근거: https://gyukatsu-kyotokatsugyu.com/store/pontochohonten, https://www.gltjp.com/ja/directory/item/15263/
+- **기와미야 후쿠오카 파르코점 (極味や 福岡パルコ店)**: 후쿠오카 파르코 본관 지하 1층의 함박스테이크 전문점. 달군 돌로 마저 익히는 함박스테이크를 식당 스타일로 제공한다.
+  - 매장: https://kiwamiya.com/brand/
+  - 선정 근거: https://kiwamiya.com/brand/
+
+## 카레 · カレー (10곳)
+
+- **유럽풍 카레 본디 진보초 본점 (欧風カレー ボンディ 神保町本店)**: 지요다구 관광협회가 간다 카레 그랑프리 수상점으로 소개하는 진보초 유럽풍 카레 본점.
+  - 매장: https://bondy.co.jp/web/contents/home.html
+  - 선정 근거: https://visit-chiyoda.tokyo/app/spot/detail/376, https://bondy.co.jp/web/contents/home.html
+- **카레라이스 전문점 에티오피아 본점 (カリーライス専門店 エチオピア 本店)**: 지요다구 관광협회가 진보초·간다의 대표적인 유명 카레점으로 소개한다. 매운맛을 70배까지 선택할 수 있는 본점.
+  - 매장: https://www.ethiopia-curry.com/%E5%BA%97%E8%88%97%E7%B4%B9%E4%BB%8B
+  - 선정 근거: https://visit-chiyoda.tokyo/app/en/spot/detail/377
+- **유럽풍 카레 가비알 진보초 본점 (欧風カレー ガヴィアル 神保町本店)**: 1982년 창업 이래 이어 온 소스와 28종 향신료를 내세우는 진보초 유럽풍 카레 전문점.
+  - 매장: https://gavial1982.net/
+  - 선정 근거: https://gavial1982.net/
+- **지유켄 난바 본점 (自由軒 難波本店)**: 1910년 난바에서 창업한 지유켄 본점으로 전통을 이어 온 명물 카레를 제공한다.
+  - 매장: https://www.jiyuken.co.jp/shop/sennichimae.html
+  - 선정 근거: https://www.jiyuken.co.jp/shop/sennichimae.html
+- **인디언 카레 산방가이점 (インデアンカレー 三番街店)**: 1947년 오사카에서 창업한 전문 브랜드를 우메다 한큐 산방가이에서 맛볼 수 있는 대표 매장. 공식 소개는 창업 이래 단맛과 매운맛의 기본을 지켜 왔다고 설명한다.
+  - 매장: https://www.indiancurry.jp/sambangai
+  - 선정 근거: https://www.indiancurry.jp/, https://www.indiancurry.jp/sambangai
+- **콜롬비아8 기타하마 본점 (Columbia8 北浜本店)**: 2008년 문을 연 오사카 스파이스 카레의 선구자로 소개되는 본점. 30종 이상 향신료와 시시토 고추를 조합하는 키마카레가 특징이다.
+  - 매장: http://columbia8.info/kitahama
+  - 선정 근거: https://www.sbfoods.co.jp/uwasanomeiten/columbia8, http://columbia8.info/kitahama
+- **수프카레 가라쿠 삿포로 본점 (スープカレーGARAKU 札幌本店)**: 브랜드의 삿포로 본점. 공식 사이트가 다섯 가지 천연 재료로 만든 생선포와 일본식 다시를 특징으로 소개하는 수프카레 전문점.
+  - 매장: https://www.s-garaku.com/shoplist.php
+  - 선정 근거: https://www.s-garaku.com/, https://www.s-garaku.com/shoplist.php
+- **수프카레 스아게 플러스 (Soup Curry Suage+)**: 삿포로 상공회의소가 2007년 창업한 삿포로 수프카레 전문점으로 소개한다. 홋카이도 채소를 튀긴 토핑과 볶은 양파 수프가 특징이다.
+  - 매장: https://suage.mom/stores/suage-plus
+  - 선정 근거: https://www.sapporo-cci.or.jp/sapporo_guide/eat/eat-05/
+- **로지우라 카리 사무라이 히라기시 총본점 (Rojiura Curry SAMURAI. 平岸総本店)**: 공식적으로 히라기시 총본점으로 소개되는 매장. 홋카이도 계약 농가의 채소와 재료별 조리법을 중시하는 전문 브랜드의 총본점이다.
+  - 매장: https://samurai-curry.com/shop_hiragishi
+  - 선정 근거: https://samurai-curry.com/shop_hiragishi, https://samurai-curry.com/
+- **카레식당 고코로 삿포로 본점 (カレー食堂 心 札幌本店)**: 삿포로 공식 관광 사이트가 2001년 창업한 수프카레 노포로 소개한다. 공식 사이트는 구운 바질을 넣은 부용·토마토 수프를 확립한 선구자 중 하나로 설명한다.
+  - 매장: https://cocoro-soupcurry.com/ja/shop/sapporo/
+  - 선정 근거: http://cocoro-soupcurry.com/ja/, https://www.sapporo.travel/gourmet/shop/shop_80-2
+
+## 카페 · 喫茶・カフェ (10곳)
+
+- **카페 드 람브르 (カフェ・ド・ランブル)**: 1948년 창업. 공식 사이트가 자가 로스팅 원두와 손바느질 넬드립을 고집하는 커피 전문점으로 소개하는 긴자의 노포.
+  - 매장: https://cafedelambre.com/
+  - 선정 근거: https://cafedelambre.com/
+- **가야바 커피 (カヤバ珈琲)**: 1916년경 지어진 전통 상가주택에서 1938년 카페가 된 야나카의 랜드마크. 보존·활용 단체가 1999년 다이토구 경관 공모 수상과 역사를 소개한다.
+  - 매장: https://taireki.com/kayaba2
+  - 선정 근거: https://taireki.com/kayaba2
+- **카페 바흐 (カフェ・バッハ)**: 1968년 창업. 공식 약력에 2000년 오키나와 정상회의 만찬에서 바흐 블렌드를 제공한 이력을 밝힌 자가 로스팅 전문점.
+  - 매장: https://www.bach-kaffee.co.jp/
+  - 선정 근거: https://www.bach-kaffee.co.jp/%e3%82%ab%e3%83%95%e3%82%a7%e3%83%bb%e3%83%90%e3%83%83%e3%83%8f%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/
+- **마루후쿠 커피 센니치마에 본점 (丸福珈琲店 千日前本店)**: 센니치마에의 마루후쿠 커피 본점으로 복고풍 공간에서 커피와 동판에 구운 핫케이크를 제공한다.
+  - 매장: https://marufukucoffeeten.com/store/marufukucoffee-sennichimae/
+  - 선정 근거: https://marufukucoffeeten.com/store/marufukucoffee-sennichimae/
+- **이노다 커피 본점 (イノダコーヒ 本店)**: 사카이마치도리의 마치야풍 외관이 특징인 이노다 커피 본점. 커피와 아침 식사, 점심, 디저트를 제공한다.
+  - 매장: https://www.inoda-coffee.co.jp/shop/honten
+  - 선정 근거: https://www.inoda-coffee.co.jp/shop/honten
+- **스마트 커피 (スマート珈琲店)**: 1932년 스마트 런치로 창업해 전후 스마트 커피로 개명했다. 공식 소개는 창업 때부터 이어 온 자가 로스팅 오리지널 커피를 강조한다.
+  - 매장: https://www.smartcoffee.jp/information
+  - 선정 근거: https://www.smartcoffee.jp/about
+- **오가와 커피 본점 (小川珈琲 本店)**: 공식적으로 본점으로 소개하는 커피 라이프스타일 거점. 상시 20종 이상의 커피, 시음 카운터와 정온 원두 케이스를 갖춘다.
+  - 매장: https://www.oc-ogawa.co.jp/shop/
+  - 선정 근거: https://www.oc-ogawa.co.jp/shop/
+- **마누커피 다이묘점 (manucoffee 大名店)**: 다이묘 1초메 이시이빌딩 1층에 있는 후쿠오카 출신 커피 브랜드 마누커피의 지점.
+  - 매장: https://www.manucoffee.com/shoplist
+  - 선정 근거: https://www.manucoffee.com/shoplist
+- **고메다 커피 본점 (コメダ珈琲店 本店)**: 공식 매장명이 본점인 나고야 대표 매장. 고메다 공식 팬사이트가 2022년 재건축·재개장과 옛 본점의 45년 역사를 상세히 소개한다.
+  - 매장: https://www.komeda.co.jp/shop/detail.html?id=1
+  - 선정 근거: https://www.komeda.co.jp/shop/detail.html?id=1, https://komeda-sankaku.com/announcements/8qb1ss0rkeon8z88
+- **고베 니시무라 커피 나카야마테 본점 (神戸にしむら珈琲店 中山手本店)**: 공식 사이트가 1948년 개업한 창업점이자 고베의 랜드마크로 소개한다. 2006년 개축 후에도 북독일풍 양식을 이어 가는 대표 매장이다.
+  - 매장: https://kobe-nishimura.jp/shop/nakayamate.html
+  - 선정 근거: https://kobe-nishimura.jp/shop/nakayamate.html
+
+## 덴푸라 · 天ぷら (10곳)
+
+- **덴푸라 곤도 (てんぷら近藤)**: 공식 사이트에서 채소 덴푸라를 중시하는 조리 철학과 두껍게 썬 고구마 덴푸라를 대표 메뉴로 소개하는 긴자의 전문점.
+  - 매장: https://tempura-kondo.com/
+  - 선정 근거: https://tempura-kondo.com/
+- **미카와 제잔쿄 (みかわ是山居)**: 요리 전문 매체 KIWAMINO의 인터뷰에서 사오토메 데쓰야가 2009년 문을 연 에도마에 덴푸라점으로 소개됐다. 요리와 미술을 결합한 공간도 취재됐다.
+  - 매장: https://mikawa-zezankyo.jimdofree.com/
+  - 선정 근거: https://www.kiwamino.com/articles/interviews/22974
+- **덴푸라 신주쿠 쓰나하치 총본점 별관 (天ぷら新宿つな八 総本店 別館)**: 1924년 창업한 쓰나하치 총본점의 영업을 이어가는 별관. 공식 공지에서 같은 점장·직원이 총본점의 영업을 계속한다고 안내한다.
+  - 매장: https://www.tunahachi.co.jp/store/53.html
+  - 선정 근거: https://www.tunahachi.co.jp/history, https://www.tunahachi.co.jp/store/1.html
+- **덴푸라 후나바시야 신주쿠 본점 (天ぷら船橋屋 新宿本店)**: 공식 연혁에 따르면 1886년 지금의 신주쿠 3초메 자리에서 군고구마 가게로 시작했다. 현재는 덴푸라 전문점 본점으로 영업한다.
+  - 매장: https://www.tempura-funabashiya.com/
+  - 선정 근거: https://www.tempura-funabashiya.com/%E8%88%B9%E6%A9%8B%E5%B1%8B130%E5%B9%B4%E3%81%AE%E3%81%82%E3%82%86%E3%81%BF/, https://www.tempura-funabashiya.com/
+- **긴자 덴이치 본점 (銀座 天一 本店)**: 공식 사이트가 1930년 창업으로 안내하는 덴푸라 전문점의 본점. 국빈·유명인을 맞은 역사와 갓 튀긴 요리를 내는 카운터를 소개한다.
+  - 매장: https://ginza-tenichi-honten.com/
+  - 선정 근거: https://ginza-tenichi-honten.com/
+- **다이코쿠야 덴푸라 본점 (大黒家天麩羅 本店)**: 공식 연혁은 1887년 아사쿠사의 소바점으로 시작해 메이지 말기 덴푸라점으로 전환했다고 설명한다. 참기름만으로 튀긴 새우 덴동을 대표 메뉴로 소개한다.
+  - 매장: http://www.tempura.co.jp/access.html
+  - 선정 근거: http://www.tempura.co.jp/aisatsu.html
+- **니혼바시 덴동 가네코 한노스케 니혼바시 총본점 (日本橋 天丼 金子半之助 日本橋総本店)**: 공식 사이트가 에도마에 덴동을 주력으로 내세우는 브랜드의 총본점. 가네코 한노스케의 조리법 수첩에서 전해진 소스와 참기름 덴푸라를 특징으로 설명한다.
+  - 매장: https://kaneko-hannosuke.com/shop?id=0020001
+  - 선정 근거: https://kaneko-hannosuke.com/, https://kaneko-hannosuke.com/shop?id=0020001
+- **덴푸라 아베 긴자 본점 (天ぷら 阿部 銀座本店)**: 공식 사이트가 나다만에서 쌓은 장인의 경험을 소개하는 덴푸라 전문점. 긴자 본점 운영 페이지는 태백 참기름과 일본산 면실유를 섞은 자체 배합을 특징으로 설명한다.
+  - 매장: https://tempuraabe.foodre.jp/
+  - 선정 근거: https://tempuraabe.foodre.jp/, https://tempura-abe-ginza.gorp.jp/
+- **덴푸라 덴카네 (天兼)**: 공식 연혁에 따르면 1903년 요쓰야의 덴푸라 노점으로 시작해 1961년 현재 매장이 완성됐다. 4대째 이어지는 에도마에 덴푸라와 전통 참기름을 소개한다.
+  - 매장: https://www.tenkane.tokyo/
+  - 선정 근거: https://www.tenkane.tokyo/
+- **덴푸라도코로 히라오 본점 (天麩羅処ひらお 本店)**: 1978년 창업한 히라오의 본점. 후쿠오카현 공식 관광 사이트에도 소개되며, 공식 사이트는 생선가게에 뿌리를 둔 재료 선정과 명물 오징어 시오카라를 설명한다.
+  - 매장: https://www.hirao-foods.net/shop/head/
+  - 선정 근거: https://www.hirao-foods.net/company/, https://www.hirao-foods.net/policy, https://www.crossroadfukuoka.jp/inbound-shop/15425
+

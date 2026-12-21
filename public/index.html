@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f9fe" />
+    <meta
+      name="description"
+      content="よりみち: 料理と街から日本のお店を探す。公式営業時間・定休日と、平日・週末の過去の口コミ待ち時間を参考に。"
+    />
+    <title>よりみち | YORIMICHI</title>
+    <link id="app-manifest" rel="manifest" data-href="/manifest.json">
+    <link rel="apple-touch-icon" href="/icons/icon-192.png">
+    <link rel="icon" type="image/svg+xml" href="/icons/brand.svg">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/theme.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/discovery-core.js" defer></script>
+    <script src="/venue-info-data.js" defer></script>
+    <script src="/venue-guide.js" defer></script>
+    <script src="/catalog-data.js" defer></script>
+    <script src="/manifest-data.js" defer></script>
+    <script src="/personal-core.js" defer></script>
+    <script src="/notebook.js" defer></script>
+    <script src="/compare.js" defer></script>
+    <script src="/places-ui.js" defer></script>
+    <script src="/local-actions.js" defer></script>
+    <script src="/recent.js" defer></script>
+    <script src="/pwa.js" defer></script>
+    <script src="/planner-core.js" defer></script>
+    <script src="/planner.js" defer></script>
+    <script src="/reservation-data.js" defer></script>
+    <script src="/reservations.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header id="header"></header>
+    <div id="connection" role="status"></div>
+    <div id="app-update" class="shell update-banner" role="status" hidden></div>
+    <div id="storage-warning" class="storage-warning shell" role="alert" hidden></div>
+    <main id="main" tabindex="-1" aria-busy="true"><div class="empty" role="status">読み込み中 / 불러오는 중 / Loading</div></main>
+    <footer id="footer"></footer>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <dialog id="confirm-dialog" aria-labelledby="confirm-title"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript
+      >JavaScript を有効にしてください。 JavaScript를 활성화해 주세요.
+      JavaScript is required.</noscript
+    >
+  </body>
+</html>

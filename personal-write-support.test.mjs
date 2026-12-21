@@ -1,0 +1,5 @@
+import{test}from'node:test';import assert from'node:assert/strict';import fs from'node:fs/promises';import vm from'node:vm';
+const source=await fs.readFile(new URL('./public/personal-core.js',import.meta.url),'utf8');
+test('unsupported locks fail closed without executing any durable write',async()=>{const ctx={navigator:{},URLSearchParams};vm.runInNewContext(source,ctx);let calls=0;assert.equal(ctx.YM_PERSONAL.personalWritesSupported(),false);await assert.rejects(ctx.YM_PERSONAL.withPersonalLock(()=>calls++),e=>e.code==='personal_lock_unavailable');assert.equal(calls,0);});
+test('read-only flush remains available so public pages do not depend on lock support',async()=>{const ctx={navigator:{},URLSearchParams};vm.runInNewContext(source,ctx);assert.equal(await ctx.YM_PERSONAL.withPersonalLock(()=>42,{readOnly:true}),42);});
+test('supported locks run mutations under a shared origin lock',async()=>{const names=[],ctx={navigator:{locks:{request:async(name,task)=>{names.push(name);return task();}}},URLSearchParams};vm.runInNewContext(source,ctx);assert.equal(await ctx.YM_PERSONAL.withPersonalLock(()=>7),7);assert.deepEqual(names,['ym-personal-write-v1']);});

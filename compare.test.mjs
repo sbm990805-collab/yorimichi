@@ -1,0 +1,3 @@
+import {test} from'node:test';import assert from'node:assert/strict';import fs from'node:fs/promises';import vm from'node:vm';
+const source=await fs.readFile(new URL('./public/compare.js',import.meta.url),'utf8');const ctx={window:{addEventListener(){}},document:{addEventListener(){}}};vm.runInNewContext(source,ctx);
+test('comparison UI supports all three languages and marks historical evidence',()=>{for(const [k,v]of Object.entries(ctx.window.YM_COMPARE.words)){assert.equal(v.length,3,k);assert.ok(v.every(s=>s.trim()),k);}assert.ok(source.includes('o.eligible===true'));assert.ok(source.includes('scope="row"'));assert.ok(source.includes('tabindex="0"'));assert.ok(!source.includes('/api/'));});

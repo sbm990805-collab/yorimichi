@@ -1,0 +1,15 @@
+import {createHash} from 'node:crypto';
+import fs from 'node:fs/promises';
+const root=new URL('../',import.meta.url);
+const manifest=JSON.parse(await fs.readFile(new URL('public/manifest.json',root),'utf8'));
+if(manifest.scope!=='/'||manifest.display!=='standalone'||manifest.icons.length!==2)throw Error('Invalid PWA manifest');
+const release=JSON.parse(await fs.readFile(new URL('pwa-release.json',root),'utf8'));
+if(!Number.isSafeInteger(release.version)||release.version<1||!Array.isArray(release.assets)||!release.assets.every(s=>/^\/[a-zA-Z0-9_.\/-]+$/.test(s)&&!s.startsWith('/api/')&&!s.includes('..')))throw Error('Invalid public cache release');
+for(const asset of release.assets)await fs.access(new URL('public'+asset,root));
+const digest=createHash('sha256').update(JSON.stringify({manifest,release}));
+for(const asset of release.assets.filter(s=>s!=='/manifest-data.js'))digest.update(asset).update(await fs.readFile(new URL('public'+asset,root)));
+digest.update(await fs.readFile(new URL('public/sw.js',root)));
+const cacheName='ym-public-v'+release.version+'-'+digest.digest('hex').slice(0,12);
+await fs.writeFile(new URL('public/manifest-data.js.tmp',root),"'use strict';\nglobalThis.YM_PWA_MANIFEST = "+JSON.stringify(manifest).replaceAll('<','\\u003c')+';\nglobalThis.YM_PUBLIC_CACHE = '+JSON.stringify(cacheName)+';\nglobalThis.YM_PUBLIC_ASSETS = '+JSON.stringify(release.assets)+';\n');
+await fs.rename(new URL('public/manifest-data.js.tmp',root),new URL('public/manifest-data.js',root));
+console.log('Validated public PWA manifest + worker fallback.');
